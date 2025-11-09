@@ -1,0 +1,5 @@
+Rule ID: PE_01
+Condition: Pre-eclampsia Diagnosis
+Logic: If a pregnant woman is beyond 20 weeks of gestation AND has a blood pressure of 140/90 mmHg or higher on two occasions at least 15 minutes apart AND has proteinuria, THEN a diagnosis of 'Pre-eclampsia' is confirmed.
+Contraindication: None
+Source: FOGSI-ICOG Good Clinical Practice Recommendations (GCPR) on Hypertensive Disorders in Pregnancy

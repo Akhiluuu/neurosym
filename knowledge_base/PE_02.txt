@@ -1,0 +1,5 @@
+Rule ID: PE_02
+Condition: Severe Pre-eclampsia Treatment
+Logic: If a patient's diagnosis is 'Severe Pre-eclampsia' AND their blood pressure needs rapid control, THEN 'Oral Nifedipine' (10-30 mg) or 'Labetalol' (IV or Oral) are recommended first-line treatments to target a blood pressure of less than 140/90 mmHg.
+Contraindication: None
+Source: FOGSI-ICOG GCPR on Hypertensive Disorders in Pregnancy

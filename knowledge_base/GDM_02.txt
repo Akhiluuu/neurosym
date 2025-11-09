@@ -1,0 +1,5 @@
+Rule ID: GDM_02
+Condition: GDM Initial Management
+Logic: If a patient is newly diagnosed with 'GDM', THEN the first line of management is 'Medical Nutrition Therapy (MNT)' and physical exercise (e.g., 30-minute walk daily) for a trial period of 2 weeks.
+Contraindication: None
+Source: FOGSI GCPR on Hyperglycemia in Pregnancy

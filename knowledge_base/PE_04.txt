@@ -1,0 +1,5 @@
+Rule ID: PE_04
+Condition: Delivery Timing for Severe Pre-eclampsia
+Logic: If a patient's diagnosis is 'Severe Pre-eclampsia', THEN delivery is recommended after 34 completed weeks of gestation, once the mother is stabilized.
+Contraindication: None
+Source: FOGSI-ICOG GCPR on Hypertensive Disorders in Pregnancy

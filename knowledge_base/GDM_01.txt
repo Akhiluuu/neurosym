@@ -1,0 +1,5 @@
+Rule ID: GDM_01
+Condition: GDM Diagnosis (Single-Step Test)
+Logic: If a pregnant woman is given a 75g oral glucose load, irrespective of her last meal, AND her 2-hour plasma glucose is 140 mg/dL or higher, THEN a diagnosis of 'Gestational Diabetes Mellitus' is confirmed.
+Contraindication: None
+Source: Government of India Guidelines on Diagnosis & Management of GDM / DIPSI Guidelines

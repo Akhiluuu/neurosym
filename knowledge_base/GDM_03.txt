@@ -1,0 +1,5 @@
+Rule ID: GDM_03
+Condition: GDM Pharmacologic Treatment Trigger
+Logic: If a patient with 'GDM' has been on Medical Nutrition Therapy (MNT) and exercise for 2 weeks AND her 2-hour post-prandial blood sugar (PPBS) remains at 120 mg/dL or higher, THEN medical management should be started.
+Contraindication: None
+Source: FOGSI GCPR on Hyperglycemia in Pregnancy / MoHFW GDM Guidelines

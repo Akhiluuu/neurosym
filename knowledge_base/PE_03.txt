@@ -1,0 +1,5 @@
+Rule ID: PE_03
+Condition: Labetalol Contraindication
+Logic: If a medication being considered is 'Labetalol', THEN check the patient's medical history.
+Contraindication: Do NOT recommend 'Labetalol' if the patient has a documented history of 'Asthma', 'Diabetes Mellitus', or 'Congestive Cardiac Failure'.
+Source: FOGSI-ICOG GCPR on Hypertensive Disorders in Pregnancy

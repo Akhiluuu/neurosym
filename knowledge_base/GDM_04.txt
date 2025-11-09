@@ -1,0 +1,5 @@
+Rule ID: GDM_04
+Condition: GDM First-Line Medication
+Logic: If a patient with 'GDM' requires medical management after failing to meet glycemic targets with MNT, THEN 'Metformin' is a recommended first-line oral therapy.
+Contraindication: Metformin can be initiated at or after 20 weeks of gestation.
+Source: FOGSI GCPR on Hyperglycemia in Pregnancy / MoHFW GDM Guidelines

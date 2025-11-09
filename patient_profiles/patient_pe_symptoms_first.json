@@ -1,0 +1,9 @@
+{
+  "patient_id": "PATIENT-004",
+  "diagnosis": "Pre eclampsia",
+  "gestational_week": 19,
+  "blood_pressure": "155/100 mmHg",
+  "comorbidities":[],
+  "symptoms": ["persistent headache", "flashing lights"],
+  "consultation_transcript": "Patient: Doctor, I'm really worried. For the past few days, I've had this terrible headache that just won't go away, even with paracetamol. And sometimes I'm seeing flashing lights in front of my eyes. Doctor: I see. Let's check your blood pressure. It's 155 over 100. Given your symptoms and this high reading, it looks like you are developing pre-eclampsia. We need to start you on some medication to manage your blood pressure."
+}
